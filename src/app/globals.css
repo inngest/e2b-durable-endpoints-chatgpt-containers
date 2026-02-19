@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --color-e2b: #f5ab35;
+  --color-e2b-light: #ffc96b;
+  --color-e2b-dark: #d4891a;
+  --color-e2b-muted: rgba(245, 171, 53, 0.15);
+}
+
+body {
+  background-color: #09090b;
+  color: #fafafa;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #52525b;
+}
+
+/* Smooth scroll for chat container */
+.chat-scroll {
+  scroll-behavior: smooth;
+}
+
+/* Shimmer animation for execution progress bar */
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(400%); }
+}
